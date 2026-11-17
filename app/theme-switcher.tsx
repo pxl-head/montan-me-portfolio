@@ -21,7 +21,8 @@ export function ThemeSwitcher({ language }: { language: Language }) {
   const labels = siteCopy[language].theme;
 
   useEffect(() => {
-    const savedTheme = window.localStorage.getItem('montan-theme');
+    let savedTheme: string | null = null;
+    try { savedTheme = window.localStorage.getItem('montan-theme'); } catch { /* Use the default accent when storage is blocked. */ }
     if (!savedTheme || !isTheme(savedTheme)) return;
 
     document.documentElement.setAttribute('data-theme', savedTheme);
@@ -34,7 +35,7 @@ export function ThemeSwitcher({ language }: { language: Language }) {
 
     setTheme(value);
     document.documentElement.setAttribute('data-theme', value);
-    window.localStorage.setItem('montan-theme', value);
+    try { window.localStorage.setItem('montan-theme', value); } catch { /* The selected accent still applies to this page. */ }
   };
 
   return (

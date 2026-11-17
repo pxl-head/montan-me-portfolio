@@ -5,6 +5,7 @@
 import { useEffect, useRef, useState } from 'react';
 
 import { assetPath } from './asset-path';
+import responsiveImages from './responsive-images.json';
 import {
   caseCredits,
   siteCopy,
@@ -106,6 +107,8 @@ export function ProjectGallery({
           <div className="image-wrap">
             <img
               src={assetPath(project.image)}
+              srcSet={responsiveImages[project.image as keyof typeof responsiveImages]?.sources.map((image) => `${assetPath(image.src)} ${image.width}w`).join(', ')}
+              sizes="(max-width: 760px) 100vw, 50vw"
               alt={project.alt}
               width={project.width}
               height={project.height}
@@ -124,19 +127,19 @@ export function ProjectGallery({
         </figure>
       </button>
 
-      {open && (
-        <dialog
+      <dialog
           ref={dialogRef}
           className="gallery-dialog"
           aria-labelledby={`gallery-title-${project.gallerySlug}`}
           aria-describedby={`gallery-counter-${project.gallerySlug}`}
-          onCancel={() => handleOpenChange(false)}
+          onClose={() => setOpen(false)}
         >
+          {open && <>
           <button
             type="button"
             className="gallery-close"
             aria-label={labels.close}
-            onClick={() => handleOpenChange(false)}
+            onClick={() => dialogRef.current?.close()}
           >
             <span aria-hidden="true">×</span>
           </button>
@@ -256,8 +259,8 @@ export function ProjectGallery({
               </div>
             </section>
           )}
+          </>}
         </dialog>
-      )}
     </>
   );
 }

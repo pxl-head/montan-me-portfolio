@@ -362,7 +362,7 @@ a:focus-visible {
   height: 100svh;
   object-fit: cover;
   object-position: center;
-  animation: hero-arrive 1.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+  @media (prefers-reduced-motion: no-preference) { animation: hero-arrive 1.4s cubic-bezier(0.22, 1, 0.36, 1) both; }
 }
 
 .hero-scrim {
@@ -446,7 +446,7 @@ a:focus-visible {
 .signal-strip div {
   display: flex;
   width: max-content;
-  animation: signal 18s linear infinite;
+  /* Keep the decorative strip static; no continuously moving text. */
 }
 
 .signal-strip span {
@@ -607,7 +607,11 @@ a:focus-visible {
   box-shadow: 0 0 0 1px rgba(243, 240, 234, 0.2);
 }
 
+.gallery-dialog[open] { display: grid; }
+.gallery-dialog:modal { overscroll-behavior: contain; }
 .gallery-dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
   background: rgb(0 0 0 / 82%);
   backdrop-filter: blur(6px);
 }
@@ -1317,13 +1321,12 @@ footer {
     scroll-behavior: auto;
   }
 
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
+  .hero-art { transform: none; opacity: 1; }
+  .language-slider, .site-menu summary::after, .theme-choice,
+  .site-header a::after, .project-card img, .social-list a {
+    transition-property: color, background-color, border-color, opacity, filter, box-shadow;
   }
+  .project-card:hover img, .theme-choice:hover { transform: none; }
 }
 /* Narrow Google Font system: condensed body, editorial display, compact labels. */
 body {

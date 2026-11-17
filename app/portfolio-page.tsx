@@ -5,6 +5,7 @@
 import { useEffect } from 'react';
 
 import { assetPath } from './asset-path';
+import responsiveImages from './responsive-images.json';
 import { siteCopy, type Language } from './i18n';
 import { LanguageSwitcher } from './language-switcher';
 import { ProjectGallery } from './portfolio-gallery';
@@ -90,6 +91,8 @@ export function PortfolioPage({ language }: { language: Language }) {
         <img
           className="hero-art"
           src={assetPath('/media/cover.webp')}
+          srcSet={responsiveImages['/media/cover.webp'].sources.map((image) => `${assetPath(image.src)} ${image.width}w`).join(', ')}
+          sizes="max(100vw, 142svh)"
           alt={copy.hero.alt}
           width="2200"
           height="1555"

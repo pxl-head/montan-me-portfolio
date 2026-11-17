@@ -1,0 +1,175 @@
+{
+  "/gallery/drama-industry/01.webp": {
+    "width": 1280,
+    "height": 853,
+    "sha256": "92d7733c98b047102b2b2c1cb2a20298e361f8b4945a29b6b868e891d60894d9",
+    "sources": [
+      {
+        "src": "/media/responsive/3b9b1a8942aa1f26-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/responsive/557d24fddf4e5b5d-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/gallery/drama-industry/01.webp",
+        "width": 1280
+      }
+    ]
+  },
+  "/gallery/horse-games/01.webp": {
+    "width": 960,
+    "height": 1280,
+    "sha256": "73d70c734478dbf59ef045e77b957d52565715c48efa7a3a05b75b7d5a41ad8c",
+    "sources": [
+      {
+        "src": "/media/responsive/1801cbf12a06e00c-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/gallery/horse-games/01.webp",
+        "width": 960
+      }
+    ]
+  },
+  "/gallery/md/01.webp": {
+    "width": 1179,
+    "height": 777,
+    "sha256": "b0ede12dffe7868f8ca615807571c1468a5669ad7e094536f0347009b5c5a110",
+    "sources": [
+      {
+        "src": "/media/responsive/231599f176f68e49-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/gallery/md/01.webp",
+        "width": 1179
+      }
+    ]
+  },
+  "/gallery/pony/01.webp": {
+    "width": 892,
+    "height": 1280,
+    "sha256": "9067a03e8ab926aa220465a7e447e04c1ff2c382b0b03eb1e8d37ca2ff641f16",
+    "sources": [
+      {
+        "src": "/media/responsive/d4bb018e341cc7ca-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/gallery/pony/01.webp",
+        "width": 892
+      }
+    ]
+  },
+  "/gallery/styling/01.webp": {
+    "width": 960,
+    "height": 1280,
+    "sha256": "85bddf70003e4f3ddf95570f20d4ec460cff66197a491e5877d8e7476e17e57c",
+    "sources": [
+      {
+        "src": "/media/responsive/7d9e3408c71a3f30-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/gallery/styling/01.webp",
+        "width": 960
+      }
+    ]
+  },
+  "/gallery/veins-of-vanity/04.webp": {
+    "width": 853,
+    "height": 1280,
+    "sha256": "761d02f8cbbc3c178e1c6b81ab024dbff0f35ba3a33c114e6f8574e996b656e7",
+    "sources": [
+      {
+        "src": "/media/responsive/1cdb27e7f8fccfb1-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/gallery/veins-of-vanity/04.webp",
+        "width": 853
+      }
+    ]
+  },
+  "/media/cheese-01.webp": {
+    "width": 853,
+    "height": 1280,
+    "sha256": "6e1f0919c595688cbdba0b4d77224f7fa271581d651d440750ab571be2306445",
+    "sources": [
+      {
+        "src": "/media/responsive/95323502f0062bef-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/cheese-01.webp",
+        "width": 853
+      }
+    ]
+  },
+  "/media/cover.webp": {
+    "width": 2200,
+    "height": 1555,
+    "sha256": "7709acd8b700ef5e386b9ace42dc2e2e41ba406536dbeaf8340ddfa88e8b4efe",
+    "sources": [
+      {
+        "src": "/media/responsive/fa702cdfb59ef5ec-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/responsive/08069fff4e58397a-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/media/responsive/87cfe1186c45d685-1440.webp",
+        "width": 1440
+      },
+      {
+        "src": "/media/cover.webp",
+        "width": 2200
+      }
+    ]
+  },
+  "/media/heart-01.webp": {
+    "width": 853,
+    "height": 1280,
+    "sha256": "62e901c959f771d751c2a7805b14726818b6d83a213b03eed402a32610744219",
+    "sources": [
+      {
+        "src": "/media/responsive/4271303a00db1f0e-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/heart-01.webp",
+        "width": 853
+      }
+    ]
+  },
+  "/media/heart-02.webp": {
+    "width": 1178,
+    "height": 792,
+    "sha256": "59e7aac8fb6d1a3f3f9a19b2cb95f137f1c1d513e9d0849af628422787ab6a2b",
+    "sources": [
+      {
+        "src": "/media/responsive/d09088664905b025-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/media/heart-02.webp",
+        "width": 1178
+      }
+    ]
+  },
+  "/media/mark.webp": {
+    "width": 478,
+    "height": 480,
+    "sha256": "6bda8b524bb9154032af8324602c02a7eb388fe707dd2f2ab0eaee8e3dc9a28c",
+    "sources": [
+      {
+        "src": "/media/mark.webp",
+        "width": 478
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "publicRoot": "public",
+  "outputUrl": "/media/responsive",
+  "manifest": "app/responsive-images.json",
+  "widths": [
+    480,
+    960,
+    1440
+  ],
+  "images": [
+    "/gallery/drama-industry/01.webp",
+    "/gallery/horse-games/01.webp",
+    "/gallery/md/01.webp",
+    "/gallery/pony/01.webp",
+    "/gallery/styling/01.webp",
+    "/gallery/veins-of-vanity/04.webp",
+    "/media/cheese-01.webp",
+    "/media/cover.webp",
+    "/media/heart-01.webp",
+    "/media/heart-02.webp",
+    "/media/mark.webp"
+  ]
+}
