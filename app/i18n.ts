@@ -113,10 +113,6 @@ export const caseCredits: Record<string, CreditGroup[]> = {
       role: 'creativeDirector',
       people: [instagram('@avotarip', 'avotarip', 'Y2xvNHh5azAyZTAz')],
     },
-    {
-      role: 'style',
-      people: [instagram('@outside.inc', 'outside.inc', 'cDQyNGp1aTNydDFs')],
-    },
   ],
   'horse-games': [
     {
